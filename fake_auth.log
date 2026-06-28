@@ -1,0 +1,7 @@
+Jun 27 20:00:01 server sshd[1234]: Accepted password for root from 192.168.1.10 port 54321 ssh2
+Jun 27 20:01:10 server sshd[1235]: Failed password for invalid user admin from 192.168.1.50 port 33211 ssh2
+Jun 27 20:01:12 server sshd[1236]: Failed password for invalid user admin from 192.168.1.50 port 33215 ssh2
+Jun 27 20:01:15 server sshd[1237]: Failed password for invalid user admin from 192.168.1.50 port 33220 ssh2
+Jun 27 20:01:18 server sshd[1238]: Failed password for invalid user admin from 192.168.1.50 port 33225 ssh2
+Jun 27 20:01:20 server sshd[1239]: Failed password for invalid user admin from 192.168.1.50 port 33230 ssh2
+Jun 27 20:02:00 server sshd[1240]: Accepted password for samuel from 192.168.1.15 port 543
